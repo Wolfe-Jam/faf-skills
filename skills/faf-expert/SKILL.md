@@ -76,23 +76,9 @@ npm install -g faf-cli        # or: brew install wolfe-jam/faf/faf-cli
 faf --version
 ```
 
-**2. Add the MCP server.** In Claude Code:
-```bash
-claude mcp add faf -- npx -y claude-faf-mcp@7.0.1
-```
-Or in Claude Desktop, add this to `claude_desktop_config.json` and restart Claude:
-```json
-{
-  "mcpServers": {
-    "faf": {
-      "command": "npx",
-      "args": ["-y", "claude-faf-mcp@7.0.1"]
-    }
-  }
-}
-```
+**Optional: the MCP server.** [claude-faf-mcp](https://github.com/Wolfe-Jam/claude-faf-mcp) brings these tools into Claude as an MCP server; its README shows how to add it.
 
-**3. The loop to 100% ✪**
+**2. The loop to 100% ✪**
 ```bash
 faf auto     # 1. detect stack + language, seed context from your README
 faf score    # 2. the % + exactly which slots are still empty

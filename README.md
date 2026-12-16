@@ -78,8 +78,7 @@ Every command, flag and tool a skill names is checked against the live faf-cli a
 ## Prerequisites
 
 ```bash
-npm install -g faf-cli                           # required (or: brew install wolfe-jam/faf/faf-cli)
-claude mcp add faf -- npx -y claude-faf-mcp@7.0.1   # optional: MCP server
+npm install -g faf-cli   # required (or: brew install wolfe-jam/faf/faf-cli)
 ```
 
 ## What this plugin runs
