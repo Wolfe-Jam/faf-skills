@@ -52,7 +52,10 @@ temp/
 # Skill-a-Day staging — proven skills graduate one/day into skills/
 .staging/
 
-# CLAUDE.md: generated locally by `faf sync` from project.faf.yaml. Not committed:
-# the Claude plugin directory refuses CLAUDE.md from unverified organizations (#23),
-# and doesn't load one at the plugin root anyway.
+# Agent instruction files: keep a local, untracked copy for working on this repo.
+# Never commit them: the Claude plugin directory refuses CLAUDE.md, CLAUDE.local.md,
+# AGENTS.md and .claude/rules from unverified organizations (#23).
 CLAUDE.md
+CLAUDE.local.md
+AGENTS.md
+.claude/rules/

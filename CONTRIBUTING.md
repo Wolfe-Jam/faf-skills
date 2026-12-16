@@ -252,6 +252,7 @@ This repository is the FAF Skills plugin in the Claude directory, which reads it
 - **`project.faf.yaml`, not `project.faf`:** an exception for the Claude directory, which doesn't accept the `.faf` extension. The content is the same `.faf` (`application/vnd.faf+yaml`). Score it with the path: `faf score project.faf.yaml`.
 - **No scripts:** the `skills.json` generator lives in [faf-skills-site](https://github.com/Wolfe-Jam/faf-skills-site) (`scripts/build-skills-json.mjs`).
 - **`.claude-plugin/marketplace.json`:** known fields only.
+- **No `CLAUDE.md`, `CLAUDE.local.md`, `AGENTS.md` or `.claude/rules`** in this repository: the directory refuses them from unverified organizations (#23). `.gitignore` keeps them out; a local copy for your own work is fine.
 
 ---
 
