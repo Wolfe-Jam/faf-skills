@@ -95,7 +95,7 @@ The AI **only suggests facts your goal/README literally state**, never invents, 
 ## When you're done here
 
 - Want a `.faf` generated from the repo, with the goal and six W's suggested for you to confirm? → **faf-wizard**
-- Want to **master** the format (scoring internals, MCP config, sync)? → **faf-expert**
+- Want to **master** the format (scoring internals, MCP tools, sync)? → **faf-expert**
 - Driving a repo all the way with an agent? → **`faf go`** / **`faf loop`**
 
 ---

@@ -328,7 +328,7 @@ Optionally run `faf sync` to emit CLAUDE.md (and `faf export --agents` for AGENT
 
 - **faf-context** — the builder's quickstart: hand the AI what it needs to hit 100%, fast
 - **faf-wizard**: a .faf for any project: the repo's facts filled in, the goal and six W's suggested for you to confirm
-- **faf-expert** — master the format: scoring internals, MCP config, sync, the always-33 slot model
+- **faf-expert** — master the format: scoring internals, MCP tools, sync, the always-33 slot model
 
 ---
 
