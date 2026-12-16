@@ -10,10 +10,7 @@ This toolkit provides Championship-Grade Skills for working with FAF (Foundation
 
 ### 1. Fork the Repository
 
-```bash
-git clone https://github.com/Wolfe-Jam/faf-skills.git
-cd faf-skills
-```
+Fork the repository on GitHub, then clone your fork and work in its folder.
 
 ### 2. Create a New Skill
 

@@ -51,3 +51,8 @@ temp/
 
 # Skill-a-Day staging — proven skills graduate one/day into skills/
 .staging/
+
+# CLAUDE.md: generated locally by `faf sync` from project.faf.yaml. Not committed:
+# the Claude plugin directory refuses CLAUDE.md from unverified organizations (#23),
+# and doesn't load one at the plugin root anyway.
+CLAUDE.md
