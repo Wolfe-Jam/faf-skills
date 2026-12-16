@@ -51,3 +51,11 @@ temp/
 
 # Skill-a-Day staging — proven skills graduate one/day into skills/
 .staging/
+
+# Agent instruction files: keep a local, untracked copy for working on this repo.
+# Never commit them: the Claude plugin directory refuses CLAUDE.md, CLAUDE.local.md,
+# AGENTS.md and .claude/rules from unverified organizations (#23).
+CLAUDE.md
+CLAUDE.local.md
+AGENTS.md
+.claude/rules/
