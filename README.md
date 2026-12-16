@@ -28,7 +28,7 @@ git clone https://github.com/Wolfe-Jam/faf-skills.git && cp -r faf-skills/skills
 | **faf-context** — `/faf-context` | The quickstart: a sharp goal plus the who, what, why, where, when and how, to **100% ✪** fast |
 | **faf-go** — `/faf-go` | A guided interview (AskUserQuestion) for the slots only you can fill |
 | **faf-wizard** — `/faf-wizard` | `project.faf` generator: repo facts filled in, the goal and six W's suggested for you to confirm |
-| **faf-expert** — `/faf-expert` | The reference: how scoring works, MCP setup, sync, and the 33 slots every `.faf` is scored on |
+| **faf-expert** — `/faf-expert` | The reference: how scoring works, the MCP tools, sync, and the 33 slots every `.faf` is scored on |
 | **wjttc-builder** — `/wjttc-builder` | Plans and generates WJTTC test suites, tiered by risk (Brake · Engine · Aero · Tyre · Pit) |
 | **wjttc-tester** — `/wjttc-tester` | Runs a test plan, reproduces bugs, and files a tiered report |
 | **repo-maintainer** — `/repo-maintainer` | Multi-phase repository health audit |
@@ -78,13 +78,12 @@ Every command, flag and tool a skill names is checked against the live faf-cli a
 ## Prerequisites
 
 ```bash
-npm install -g faf-cli                           # required (or: brew install wolfe-jam/faf/faf-cli)
-claude mcp add faf -- npx -y claude-faf-mcp@7.0.1   # optional: MCP server
+npm install -g faf-cli   # required (or: brew install wolfe-jam/faf/faf-cli)
 ```
 
 ## What this plugin runs
 
-The plugin ships skills only: no hooks, no MCP servers, nothing runs on install. The skills ask Claude to run local `faf` commands, which read and write files in your project (`project.faf`, `CLAUDE.md`, `AGENTS.md`). Network use: installing `faf-cli` or running `npx claude-faf-mcp@7.0.1` downloads from npm; `faf git <url>` shallow-clones a public GitHub repo to a temp folder; `faf bench --submit` (opt-in) posts a score receipt to a public ledger. The plugin itself collects no data.
+The plugin ships skills only: no hooks, no MCP servers, nothing runs on install. The skills ask Claude to run local `faf` commands, which read and write files in your project (`project.faf`, `CLAUDE.md`, `AGENTS.md`). Network use: installing `faf-cli` downloads from npm; `faf git <url>` shallow-clones a public GitHub repo to a temp folder; `faf bench --submit` (opt-in) posts a score receipt to a public ledger. The plugin itself collects no data.
 
 **Support:** [GitHub issues](https://github.com/Wolfe-Jam/faf-skills/issues) · team@faf.one
 

@@ -1,6 +1,6 @@
 ---
 name: faf-expert
-description: 'The reference for the IANA-registered .faf format (application/vnd.faf+yaml): the 33 slots every .faf is scored on, scoring, MCP setup, `faf sync` to CLAUDE.md, `faf export` to AGENTS.md and other files, and project memory (.fafm) for the BEST rung. Use for questions about how FAF works: "how is my score calculated?", "what does slotignored mean?", "set up the FAF MCP server", "how does faf sync work with CLAUDE.md?". New to FAF? Start with faf-context.'
+description: 'The reference for the IANA-registered .faf format (application/vnd.faf+yaml): the 33 slots every .faf is scored on, scoring, the FAF MCP tools, `faf sync` to CLAUDE.md, `faf export` to AGENTS.md and other files, and project memory (.fafm) for the BEST rung. Use for questions about how FAF works: "how is my score calculated?", "what does slotignored mean?", "which MCP tools does FAF have?", "how does faf sync work with CLAUDE.md?". New to FAF? Start with faf-context.'
 license: MIT
 ---
 
@@ -19,7 +19,7 @@ project: project.faf
 
 # FAF Expert — Master the Format
 
-**`.faf` is an IANA-registered context format (`application/vnd.faf+yaml`)** — a typed, portable file *you own*, readable by any AI, with no bespoke manifest and no vendor lock-in. This is the mechanic's manual: scoring internals, MCP configuration, bi-directional sync, and the full slot model.
+**`.faf` is an IANA-registered context format (`application/vnd.faf+yaml`)** — a typed, portable file *you own*, readable by any AI, with no bespoke manifest and no vendor lock-in. This is the mechanic's manual: scoring internals, the MCP tools, bi-directional sync, and the full slot model.
 
 
 ## Steps
@@ -34,13 +34,13 @@ project: project.faf
 |-------|---------------|---|
 | **faf-wizard** | A `.faf` for any project: repo facts filled in, the goal and six W's suggested for you to confirm | Generate |
 | **faf-context** | The builder's quickstart — hand the AI what it needs to hit **100% ✪**, fast | **← start here if you're new** |
-| **faf-expert** *(you are here)* | Master the format — scoring internals, MCP config, sync, the full slot model | Deep |
+| **faf-expert** *(you are here)* | Master the format — scoring internals, MCP tools, sync, the full slot model | Deep |
 
 *New to FAF? Start with **faf-context** to reach 100%. Come here to go deep.*
 
 ## When to use this skill
 
-- Configuring `.faf` files and the MCP server beyond the basics
+- Configuring `.faf` files beyond the basics
 - Understanding the scoring engine and how to drive a project to high tiers
 - Multi-AI workflows — one context across Claude, Cursor, Gemini, Codex, Windsurf
 - Reviving a legacy codebase into AI-readable project DNA
@@ -76,23 +76,7 @@ npm install -g faf-cli        # or: brew install wolfe-jam/faf/faf-cli
 faf --version
 ```
 
-**2. Add the MCP server.** In Claude Code:
-```bash
-claude mcp add faf -- npx -y claude-faf-mcp@7.0.1
-```
-Or in Claude Desktop, add this to `claude_desktop_config.json` and restart Claude:
-```json
-{
-  "mcpServers": {
-    "faf": {
-      "command": "npx",
-      "args": ["-y", "claude-faf-mcp@7.0.1"]
-    }
-  }
-}
-```
-
-**3. The loop to 100% ✪**
+**2. The loop to 100% ✪**
 ```bash
 faf auto     # 1. detect stack + language, seed context from your README
 faf score    # 2. the % + exactly which slots are still empty
@@ -237,20 +221,11 @@ The `.faf` **is** the standard — commit it, and everyone's AI shares one conte
 
 ## Troubleshooting
 
-**MCP server not responding**
-```bash
-faf check                                   # is the .faf well-formed?
-# re-check claude_desktop_config.json (see Quick start), then restart Claude
-tail -f ~/Library/Logs/Claude/mcp-server-claude-faf-mcp.log
-```
-
 **Low AI-readiness score**
 ```bash
 faf score          # shows the empty slots holding you back
 faf go             # guided fill — close them to 100%
 ```
-
-**Tools not showing** — restart Claude after editing the config, and confirm the server started (see the MCP log above).
 
 ## Get this skill
 
